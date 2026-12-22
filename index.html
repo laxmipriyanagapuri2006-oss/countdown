@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Countdown 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="decorations">
+    <span>🍃</span>
+    <span>♡</span>
+    <span>✿</span>
+    <span>✨</span>
+    <span>🌿</span>
+    <span>♡</span>
+    <span>🍀</span>
+    <span>✧</span>
+</div>
+    <div class="container">
+
+        <h1>Birthday Countdown Begins ♡</h1>
+        <p class="subtitle">A little closer to your special day...</p>
+
+        <div class="countdown">
+
+            <div class="time-box">
+                <h2 id="days">00</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="hours">00</h2>
+                <p>Hours</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="minutes">00</h2>
+                <p>Minutes</p>
+            </div>
+
+            <div class="time-box">
+                <h2 id="seconds">00</h2>
+                <p>Seconds</p>
+            </div>
+
+        </div>
+
+        <p class="birthday-date">Until January 1st 🎀</p>
+
+        <div class="message">
+            Make a wish, something magical is coming! ♡
+        </div>
+        <button class="letter-btn" onclick="showLetter()">
+    💌 Open Birthday Letter
+</button>
+        <button class="wish-btn" onclick="showWishJar()">
+    🍀 Open Wish Jar
+</button>
+
+    </div>
+    
+    <div class="letter-page" id="letterPage">
+
+    <button class="back-btn" onclick="hideLetter()">
+        ← Back
+    </button>
+
+    <div class="letter-card">
+        <div class="envelope">💌</div>
+
+        <h1>A Little Letter For You</h1>
+
+        <p class="letter-subtitle">
+            Something special, written with love ♡
+        </p>
+
+        <button class="open-letter-btn" onclick="openLetter()">
+            Open your letter ✨
+        </button>
+
+        <div class="letter-content" id="letterContent">
+            <h2>Dear Birthday Boyy 🌷</h2>
+            <p>
+                Asalu nee birthday kii epudu exictment
+                lekundey anavu ipudu ne birthday kosam
+                       nenu sachipothuna.
+                
+                  I am soo happy i got someone like u
+                 Ee birthday nuvvu chala enjoy cheyali 
+                nee friends tho una, natho una ekada una.
+
+                Happy Birthday Bittuuuuu! 💚
+            </p>
+            <p class="signature">Love u kannaa ♡</p>
+        </div>
+    </div>
+
+</div>
+<div class="wish-page" id="wishPage">
+
+    <button class="back-btn" onclick="hideWishJar()">
+        ← Back
+    </button>
+
+    <div class="wish-card">
+
+        <h1>A Little Jar of Wishes 🍀</h1>
+
+        <p>Pick a little happiness from the jar ♡</p>
+
+        <div class="wish-jar" onclick="showWish()">
+            🫙
+        </div>
+
+        <p id="wishText">
+            Tap the jar for a little surprise! ✨
+        </p>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
